@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Vikas Chuhan
+# Hi 👋, My Name  Vikas Chuhan
 ### Software Developer · Vibe Coder · Building real-world solutions
 
 [![Profile Views](https://komarev.com/ghpvc/?username=vikaschauhan0721&label=Profile%20Views&color=0e75b6&style=flat)](https://github.com/vikaschauhan0721)
