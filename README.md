@@ -1,7 +1,7 @@
 <div align="center">
 
-# Hi 👋, My Name  Vikas Chuhan
-### Software Development Engineer · Forward Deployed Engineer (FDE) · Building real-world solutions
+# Hi 👋, I'm Vikas Chauhan
+### Software Development Engineer · Forward Deployed Engineer · Building real-world solutions
 
 [![Profile Views](https://komarev.com/ghpvc/?username=vikaschauhan0721&label=Profile%20Views&color=0e75b6&style=flat)](https://github.com/vikaschauhan0721)
 
@@ -22,32 +22,27 @@
 
 ## 🛠️ Tech Stack
 
-**Languages**
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+<div align="center">
 
-**Cloud & Tools**
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+<img alt="Tech Stack" src="https://skillicons.dev/icons?i=c,cpp,java,python,cs,mysql,postgres,mongodb,django,dotnet,gcp,docker,git,github,linux" />
 
-**Databases & Frameworks**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+</div>
 
-**AI & Office**
-![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![Microsoft Office](https://img.shields.io/badge/Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
+---
+
+### 📚 Key  Coursework
+
+**Programming & Software**
+`C Programming` · `Object-Oriented Programming (Java)` · `Windows Application Development (C#.NET)` · `ASP.NET` · `Web Application Development (J2EE)` · `Mobile Application Development (Android)` · `Software Engineering & Testing` · `System Analysis & Design`
+
+**Data & AI**
+`Data Structures (C)` · `Relational Database Management Systems` · `Big Data Analytics (Hadoop)` · `Data Science with Python` · `Generative AI` · `AI-Driven Data Science`
+
+**Systems, Cloud & Security**
+`Operating Systems (Linux)` · `System Software` · `Computer Networks` · `Cloud Computing` · `Cyber Security`
+
+**Web, Design & Business**
+`Networking & Web Development` · `UI/UX Design` · `Search Engine Optimization` · `Advanced Spreadsheet Tools` · `Foundation of Mathematics & Statistics`
 
 ---
 
@@ -63,11 +58,7 @@
 </p>
 
 <p align="center">
-  <img alt="Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=vikaschauhan0721&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/vikaschauhan0721?tab=repositories"><img alt="Trophies" src="https://github-profile-trophy.vercel.app/?username=vikaschauhan0721&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" /></a>
+  <img alt="Contribution Activity Graph" src="https://ghchart.rshah.org/vikaschauhan0721" />
 </p>
 
 ---
@@ -76,9 +67,9 @@
 
 | Project | Description | Stack | Repo |
 |---|---|---|---|
-| **Urban Air Quality Assistant** | GenAI assistant for urban air pollution and winter smog (Google Prompt War Challenge 06) | GenAI, Google Antigravity | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vikaschauhan0721/Urban-Air-Quality-Assistant) |
-| **Gym Management System** | Gym membership and workout management app (Sem 5 major project) | [Add stack] | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vikaschauhan0721/Project-sem-5-Gym-Mangmnet-Final) |
-| **PDF-ki-duniya** | [Add what it does] | [Add stack] | [![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/vikaschauhan0721/PDF-ki-duniya-) |
+| **Urban Air Quality Assistant** | GenAI assistant for urban air pollution and winter smog (Google Prompt War Challenge 06) | GenAI, Google Antigravity | [Repo](https://github.com/vikaschauhan0721/Urban-Air-Quality-Assistant) |
+| **Gym Management System** | Gym membership and workout management app (Sem 5 major project) | [Add stack] | [Repo](https://github.com/vikaschauhan0721/Project-sem-5-Gym-Mangmnet-Final) |
+| **PDF-ki-duniya** | [Add what it does] | [Add stack] | [Repo](https://github.com/vikaschauhan0721/PDF-ki-duniya-) |
 
 ---
 
